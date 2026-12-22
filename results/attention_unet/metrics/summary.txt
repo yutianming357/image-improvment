@@ -1,0 +1,5 @@
+Attention U-Net
+Best validation epoch: 76
+Samples: 88
+PSNR: 20.315928 dB
+SSIM: 0.874789

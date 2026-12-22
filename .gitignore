@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.vscode/
+datasets/raw/
+configs/*.local.yaml
+results/reproduced/
+*.pdf
+*.docx
+*.pptx
+*report.md
+*report.txt
+*.zip

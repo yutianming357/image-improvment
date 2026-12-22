@@ -1,0 +1,5 @@
+Attention U-Net (deep)
+Best validation epoch: 76
+Samples: 88
+PSNR: 20.404592 dB
+SSIM: 0.874752

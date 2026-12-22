@@ -1,0 +1,5 @@
+Checkpoint: checkpoints/unet_gpu/best_unet.pth
+Best validation epoch: 76
+Samples: 88
+PSNR: 20.268527 dB
+SSIM: 0.871821

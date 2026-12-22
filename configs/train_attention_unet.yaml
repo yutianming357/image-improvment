@@ -1,0 +1,30 @@
+model:
+  in_channels: 3
+  out_channels: 3
+  base_channels: 32
+  gate_count: 4
+epochs: 80
+batch_size: 8
+num_workers: 0
+image_size: 256
+learning_rate: 0.001
+weight_decay: 0.0001
+optimizer: Adam
+loss: L1Loss
+scheduler:
+  mode: min
+  factor: 0.5
+  patience: 5
+seed: 42
+device: cuda
+amp: true
+ssim_window: 11
+visual_samples: 10
+manifests:
+  train: datasets/processed/train.csv
+  val: datasets/processed/val.csv
+  test: datasets/processed/test.csv
+paths:
+  checkpoints: checkpoints/attention_unet
+  logs: logs/attention_unet
+  results: results/attention_unet

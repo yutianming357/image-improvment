@@ -1,0 +1,4 @@
+model,reference,samples,psnr_delta,psnr_wins,psnr_ties,psnr_losses,ssim_delta,ssim_wins,ssim_ties,ssim_losses
+attention_unet,unet_gpu,88,0.04740144991345218,50,0,38,0.0029674822633916683,51,0,37
+attention_unet_deep,unet_gpu,88,0.13606527029838786,58,0,30,0.002930825745517557,53,0,35
+attention_unet,attention_unet_deep,88,-0.08866382038493568,37,0,51,3.6656517874110826e-05,49,0,39

@@ -1,0 +1,14 @@
+paths:
+  raw: datasets/raw/UIEB/raw-890
+  reference: datasets/raw/UIEB/reference-890
+  challenging: datasets/raw/UIEB/challenging-60
+  processed: datasets/processed
+  analysis: results/data_analysis
+seed: 42
+image_size: 256
+batch_size: 8
+sample_count: 6
+flip_probability: 0.5
+ratios: {train: 0.8, val: 0.1, test: 0.1}
+# 可选官方名单，每行一个原图的文件名或唯一编号（文件名主干）。
+official_split: {train: null, val: null, test: null}
